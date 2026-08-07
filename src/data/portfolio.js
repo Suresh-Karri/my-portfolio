@@ -68,7 +68,7 @@ const portfolio = {
       "NumPy"
     ],
     image: "/images/projects/anemia-banner.png",
-    github: "https://github.com/Suresh-Karri",
+    github: "https://github.com/Suresh-Karri/Hemoai",
     demo: "",
     overview:
         "Developed a Hybrid Ensemble and Quantum Machine Learning Framework that detects anemia and classifies its severity using CBC medical data. The project combines classical machine learning with quantum machine learning techniques to improve prediction performance.",
@@ -105,7 +105,7 @@ const portfolio = {
       "Scikit-learn"
     ],
     image: "/images/projects/diamond-banner.png",
-    github: "https://github.com/Suresh-Karri",
+    github: "https://github.com/Suresh-Karri/Diamond_Price_Prediction",
     demo: "",
     overview:
     "Developed a machine learning regression model to accurately predict diamond prices based on attributes such as carat, cut, color, clarity, depth, and table. The project involved data preprocessing, feature engineering, exploratory data analysis, model training, and performance evaluation to provide reliable price predictions.",
@@ -142,7 +142,7 @@ const portfolio = {
       "JavaScript"
     ],
     image: "/images/projects/rps-banner.png",
-    github: "https://github.com/Suresh-Karri",
+    github: "https://github.com/Suresh-Karri/RockPaperScissors-HTML-CSS-Js-",
     demo: "",
     overview:
     "Developed an interactive Rock Paper Scissors web application using HTML, CSS, and JavaScript. The application features real-time gameplay against a computer opponent, score tracking, responsive design, and smooth animations to provide an engaging user experience.",
