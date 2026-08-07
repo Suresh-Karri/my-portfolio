@@ -97,7 +97,7 @@ function Hero() {
         >
           <a
             href="#projects"
-            className="rounded-xl border border-slate-700 px-7 py-3 font-semibold transition-all duration-300 hover:bg-slate-800 hover:scale-105 active:scale-95 flex items-center gap-2"
+            className="rounded-xl bg-blue-600 px-7 py-3 font-semibold transition-all duration-300 hover:bg-blue-700 hover:scale-105 active:scale-95 flex items-center gap-2"
           >
             View Projects
             <ArrowRight size={18} />

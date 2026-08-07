@@ -10,6 +10,8 @@ function Projects() {
 
   return (
     <motion.section
+      id="projects"
+      className="bg-slate-950 py-24 px-6"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
